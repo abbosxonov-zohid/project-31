@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Advanced JS Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <div class="quiz-container">
+
+    <div id="startScreen">
+      <h1>Frontend Quiz 🚀</h1>
+      <p>HTML, CSS va JavaScript bo‘yicha savollar</p>
+      <button id="startBtn">Start Quiz</button>
+    </div>
+
+    <div id="quizScreen" class="hidden">
+      <div class="top">
+        <span id="timer">15</span>
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+      </div>
+
+      <h2 id="question"></h2>
+
+      <div class="answers">
+        <button class="answer"></button>
+        <button class="answer"></button>
+        <button class="answer"></button>
+        <button class="answer"></button>
+      </div>
+
+      <button id="nextBtn">Next</button>
+      <p id="result"></p>
+    </div>
+
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>

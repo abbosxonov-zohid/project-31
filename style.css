@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #26d1de, #0b9625);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quiz-container {
+  background: #fff;
+  width: 400px;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.hidden {
+  display: none;
+}
+
+/* START SCREEN */
+#startScreen h1 {
+  margin-bottom: 10px;
+}
+
+#startScreen p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+#startBtn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: #764ba2;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#startBtn:hover {
+  transform: scale(1.05);
+}
+
+/* QUIZ TOP */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#timer {
+  font-size: 20px;
+  font-weight: bold;
+  color: #764ba2;
+}
+
+.progress {
+  width: 70%;
+  height: 8px;
+  background: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progressBar {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #198b19, #a81313);
+  animation: shrink 15s linear forwards;
+}
+
+@keyframes shrink {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+#question {
+  margin: 20px 0;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+}
+
+.answer {
+  margin: 6px 0;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #f1f1f1;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.answer:hover {
+  transform: scale(1.03);
+}
+
+.answer.correct {
+  background: #4caf50;
+  color: #fff;
+}
+
+.answer.wrong {
+  background: #f44336;
+  color: #fff;
+}
+
+#nextBtn {
+  margin-top: 12px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #764ba2;
+  color: #fff;
+  display: none;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 15px;
+  font-weight: bold;
+}
